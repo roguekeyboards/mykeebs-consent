@@ -3,7 +3,7 @@ node = "26.14.0"
 go = "1.27.4"
 golangci-lint = "2.15.0"
 actionlint = "1.7.12"
-shellcheck = "0.11.0"
+shellcheck = "0.12.0"
 
 # GITHUB_PACKAGES_TOKEN is set in mise.local.toml (gitignored), a PAT with
 # read:packages scope, used by .npmrc to install @roguekeyboards/mykeebs-brand

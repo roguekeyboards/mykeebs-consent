@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/roguekeyboards/mykeebs-consent/compare/v1.0.2...v1.0.3) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @stytch/vanilla-js to v6.4.1 ([#42](https://github.com/roguekeyboards/mykeebs-consent/issues/42)) ([815112c](https://github.com/roguekeyboards/mykeebs-consent/commit/815112c37185a9016729b99480eb72819ea0c387))
+
 ## [1.0.2](https://github.com/roguekeyboards/mykeebs-consent/compare/v1.0.1...v1.0.2) (2026-11-21)
 
 

@@ -27,7 +27,7 @@ describe('the built page', () => {
 	});
 
 	it('titles and brands the page', () => {
-		assert.ok(page.includes('<title>mykeebs — Sign in</title>'));
+		assert.ok(page.includes('<title>Sign in · mykeebs</title>'));
 		assert.ok(page.includes('<svg xmlns="http://www.w3.org/2000/svg"'));
 		assert.ok(page.includes('aria-label="mykeebs"'));
 		assert.ok(page.includes('href="data:image/svg+xml;base64,'));

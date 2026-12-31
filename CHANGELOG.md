@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.4](https://github.com/roguekeyboards/mykeebs-consent/compare/v1.0.3...v1.0.4) (2026-12-31)
+
+
+### Bug Fixes
+
+* match the sign-in page's heading and title to the other sites ([#70](https://github.com/roguekeyboards/mykeebs-consent/issues/70)) ([7ca157e](https://github.com/roguekeyboards/mykeebs-consent/commit/7ca157ebdba46d8a026ec8a5945d0e3f8ee86ab8))
+
 ## [1.0.3](https://github.com/roguekeyboards/mykeebs-consent/compare/v1.0.2...v1.0.3) (2026-12-07)
 
 
